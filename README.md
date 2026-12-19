@@ -39,7 +39,6 @@ Create a Redis database and copy its TLS connection URL (typically `rediss://...
 4. In the Render service's environment settings, update `FRONTEND_ORIGINS` to the exact Vercel site origin (for example `https://followthrough.vercel.app`, with no trailing slash). Include additional Vercel preview origins only if needed, comma-separated, then redeploy.
 
 The API health check is available at `/api/health`.
-The Blueprint requests Render's Free web-service plan. Free services can spin down when idle, so the first request after inactivity may take a while.
 
 ### 3. Deploy the frontend on Vercel
 
